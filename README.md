@@ -1,22 +1,49 @@
-<h1 align="center">Hello World 👋, I'm Abdelziz Laissaoui</h1>
-<h3 align="center">A passionate frontend developer from Algeria</h3>
+## Hi, I'm Abdelaziz Laissaoui
 
-- 🔭 I’m currently working on **building a cool portofolio**
+**AI / ML engineer**, currently in an M2 in Artificial Intelligence & Data Science at UPEC (Paris).\
+**Looking for a 6-month AI / ML engineering internship (stage de fin d'études) from March 2027.**
 
-- 🌱 I’m currently learning **JavaScript, Vue.js**
+I build machine learning and LLM systems that are correct first and evaluated honestly, and I ship them as deployed software. Before AI, I spent two years as a freelance developer building production apps for real clients.
 
-- 📫 How to reach me **azizaissa2004@gmail.com**
+📫 [LinkedIn](https://www.linkedin.com/in/abdelaziz-laissaoui-4426b9253/) · azizaissa2004@gmail.com\
+🗣️ Arabic (native) · French (C1) · English (C2)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.leetcode.com/abdelazizlaissaoui" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="abdelazizlaissaoui" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+### 🔬 Featured work
 
+**[invoice-agent](https://github.com/Abdelaziz-LAISSAOUI/invoice-agent): LLM agent for French supplier invoices** *(in progress)*\
+Reads Factur-X, text PDFs and scans, validates them with deterministic checks (totals, per-rate VAT, SIREN/VAT checksums, legal mentions), proposes a balanced journal entry under the French chart of accounts (PCG), and sends doubtful cases to human review with a full audit log. The LLM never sets an amount. Evaluated on a labelled set of 54 synthetic invoices, including a prompt-injection case, with recorded model responses so the evals replay offline.\
+`Python` `FastAPI` `LangGraph` `Gemini API` `PostgreSQL` `pgvector` `Streamlit` `Docker`
 
-<!---
-Abdelaziz-LAISSAOUI/Abdelaziz-LAISSAOUI is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Federated SLA-breach early warning for LTE networks**: final-year ML project at **Ericsson**\
+Built on real KPIs from a live LTE network (19 sites, 114 cells, 600 days), with every result measured on a leakage-safe rolling backtest:
+- Warns of **75%** of new E-RAB drop degradations about 6 days ahead (baseline: 55%).
+- Forecasts traffic 1–7 days ahead at **9.7% WAPE**, with conformal intervals that hit their 80% target.
+- Federated learning with one client per site: FedProx beats each site's own model on **17 of 19 sites**.
+
+*The code is not public yet and the data is under NDA.*\
+`PyTorch` `LightGBM` `Flower` `SHAP` `Streamlit`
+
+---
+
+### 💼 Freelance (2024 – 2026)
+
+- **Janitou Food:** full backend of a catering ordering app used daily by 100+ clients (about 300 meals/day): recurring orders, tiered billing, delivery routing, push notifications. `Node.js` `TypeScript` `PostgreSQL`
+- **Timgad Voyages:** ticket management API with a dynamic form builder and CI/CD (Docker, GitHub Actions, Watchtower, Caddy). `FastAPI` `PostgreSQL`
+- **ElecSun Power:** store and admin app for a solar company, with a solar sizing calculator. `React` `TypeScript`
+- **Prosnel Agriculture:** ordering and billing dashboard used by 25 fertilizer distributors. `React` `TypeScript`
+
+### 🏆 Hackathons
+
+🥇 **1st place**, GHack Algiers 2024 (GDG Algiers) · 🥈 **2nd place**, Deliver the Future 2025 (Yalidine)
+
+---
+
+### 🛠️ Stack
+
+**AI / ML:** PyTorch · scikit-learn · LightGBM · SHAP · Flower · LangGraph · Gemini API · RAG / pgvector\
+**Data:** Python · SQL · pandas · NumPy · Plotly · Streamlit · Jupyter\
+**Backend & Ops:** FastAPI · PostgreSQL · SQLAlchemy · Node.js · TypeScript · Docker · GitHub Actions · pytest · mypy\
+**Frontend:** React · Tailwind CSS · TanStack Query\
+**Daily driver:** Linux · Sway · tmux · C

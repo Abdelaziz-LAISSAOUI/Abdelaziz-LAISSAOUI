@@ -12,9 +12,14 @@ I build machine learning and LLM systems that are correct first and evaluated ho
 
 ### 🔬 Featured work
 
-**[invoice-agent](https://github.com/Abdelaziz-LAISSAOUI/invoice-agent): LLM agent for French supplier invoices** *(in progress)*\
-Reads Factur-X, text PDFs and scans, validates them with deterministic checks (totals, per-rate VAT, SIREN/VAT checksums, legal mentions), proposes a balanced journal entry under the French chart of accounts (PCG), and sends doubtful cases to human review with a full audit log. The LLM never sets an amount. Evaluated on a labelled set of 54 synthetic invoices, including a prompt-injection case, with recorded model responses so the evals replay offline.\
-`Python` `FastAPI` `LangGraph` `Gemini API` `PostgreSQL` `pgvector` `Streamlit` `Docker`
+**[invoice-agent](https://github.com/Abdelaziz-LAISSAOUI/invoice-agent): LLM agent for French supplier invoices**\
+Reads Factur-X e-invoices, text PDFs and scans, checks them in plain Python (totals, per-rate VAT, SIREN/SIRET/VAT checksums, legal mentions, duplicates), proposes a balanced journal entry under the French chart of accounts (PCG), and justifies the VAT treatment with citations from BOFiP and Légifrance that are verified in code. Doubtful cases go to human review with an audit log. The LLM picks accounts; Python computes every amount. Evaluated on 100 synthetic invoices (31 held out) against a no-LLM baseline:
+- **0 wrong entries auto-approved** (0 / 36); **97%** of entries fully correct vs 90% for the baseline, at about **$0.0025 per invoice**.
+- **6 / 6 prompt-injection invoices** sent to review, no false alarm on the other 94.
+- RAG over French tax sources (hybrid search, pgvector): **96%** of citations valid, **91%** of answers correct, abstains on every question the sources don't cover.
+
+Runs without an API key (`docker compose up`) by replaying recorded model answers; CI runs lint, types, tests on PostgreSQL and the evaluation.\
+`Python` `FastAPI` `LangGraph` `Gemini API` `RAG` `PostgreSQL` `pgvector` `Langfuse` `Streamlit` `Docker`
 
 **[lte-sla-early-warning](https://github.com/Abdelaziz-LAISSAOUI/lte-sla-early-warning): Federated SLA-breach early warning for LTE networks**: final-year ML project at **Ericsson**\
 Built on real KPIs from a live LTE network (19 sites, 114 cells, 600 days), with every result measured on a leakage-safe rolling backtest:
@@ -46,7 +51,7 @@ Member of the [GDG Algiers](https://gdgalgiers.dev/) development department (202
 
 ### 🛠️ Stack
 
-**AI / ML:** PyTorch · scikit-learn · LightGBM · SHAP · Flower · LangGraph · Gemini API · RAG / pgvector\
+**AI / ML:** PyTorch · scikit-learn · LightGBM · SHAP · Flower · LangGraph · Gemini API · RAG / pgvector · LLM evaluation · Langfuse\
 **Data:** Python · SQL · pandas · NumPy · Plotly · Streamlit · Jupyter\
 **Backend & Ops:** FastAPI · PostgreSQL · SQLAlchemy · Node.js · TypeScript · Docker · GitHub Actions · pytest · mypy\
 **Frontend:** React · Tailwind CSS · TanStack Query\

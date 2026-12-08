@@ -34,7 +34,7 @@ Built on real KPIs from a live LTE network (19 sites, 114 cells, 600 days), with
 
 ### 💼 Freelance (2024 – 2026)
 
-- **Janitou Food:** full backend of a catering ordering app used daily by 100+ clients (about 300 meals/day): recurring orders, tiered billing, delivery routing, push notifications. `Node.js` `TypeScript` `PostgreSQL`
+- **Janitou Food:** sole backend developer of a catering ordering app in daily use since April 2025 by about 120 clients (320 meals a day; 32,000 orders so far). It replaced order-taking over WhatsApp: kitchen, packaging and delivery lists, and tiered bills built from recorded orders. `Node.js` `TypeScript` `PostgreSQL`
 - **Timgad Voyages:** ticket management API with a dynamic form builder and CI/CD (Docker, GitHub Actions, Watchtower, Caddy). `FastAPI` `PostgreSQL`
 - **ElecSun Power:** store and admin app for a solar company, with a solar sizing calculator. `React` `TypeScript`
 - **Prosnel Agriculture:** ordering and billing dashboard used by 25 fertilizer distributors. `React` `TypeScript`
